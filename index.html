@@ -549,6 +549,7 @@ footer.site::before {
 @media (max-width: 1000px) {
   .grid--4 { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .foot-grid { grid-template-columns: 1fr 1fr; }
+  .foot-grid .col:nth-child(3) { margin-left: 0; }
 }
 @media (max-width: 860px) {
   :root { --cube: 220px; }
@@ -876,7 +877,6 @@ footer.site::before {
         <div class="sol sol--compact"><div class="num">02</div><h3>Поставка</h3><p>Резервируем со склада, оформляем документы, отгружаем по всей стране.</p></div>
         <div class="sol sol--compact"><div class="num">03</div><h3>Поддержка</h3><p>Сопровождаем проект — от пусконаладки до гарантийного обслуживания.</p></div>
       </div>
-      <p class="muted" style="margin-top:26px;font-size:14.5px">Вопросы по сотрудничеству — <a href="#contacts" style="color:var(--accent)">office@defacto-group.ru</a></p>
     </div>
   </section>
 
