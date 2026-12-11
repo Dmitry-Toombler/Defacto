@@ -451,7 +451,7 @@ footer.site::before {
 }
 .moon-bg { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
 .moon-bg .crater {
-  position: absolute; left: 0; bottom: -140px; width: 75%; height: auto;
+  position: absolute; left: 16px; bottom: 0; width: 75%; height: auto;
   filter: grayscale(1) brightness(0.42) contrast(1.15) blur(1px);
   opacity: .48;
   -webkit-mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 95%);
@@ -459,7 +459,7 @@ footer.site::before {
 }
 .moon-bg::after {
   content: "";
-  position: absolute; left: 0; bottom: 0; width: 75%; height: 100%;
+  position: absolute; left: 16px; bottom: 0; width: 75%; height: 100%;
   background: linear-gradient(to top, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.18) 55%, rgba(0,0,0,0) 88%);
   pointer-events: none;
 }
