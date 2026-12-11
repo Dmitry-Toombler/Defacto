@@ -136,18 +136,16 @@ header.site {
   display: flex; align-items: center;
   padding-block: 64px 88px;
 }
-.hero-bg { position: absolute; inset: 0; z-index: -1; perspective: 700px; perspective-origin: 50% 16%; }
+.hero-bg { position: absolute; inset: 0; z-index: -1; perspective: 800px; perspective-origin: 50% 40%; }
 .hero-bg .grid {
-  position: absolute; left: -24%; right: -24%; bottom: 0; height: 120%;
-  transform: rotateX(55deg);
+  position: absolute; left: -24%; right: -24%; bottom: -20%; height: 160%;
+  transform: rotateX(38deg);
   transform-origin: 50% 100%;
   background-image:
-    linear-gradient(rgba(255,197,46,0.32) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,197,46,0.22) 1px, transparent 1px);
+    linear-gradient(rgba(255,197,46,0.28) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,197,46,0.18) 1px, transparent 1px);
   background-size: 72px 72px;
-  -webkit-mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.85) 55%, rgba(0,0,0,0.35) 78%, transparent 95%);
-  mask-image: linear-gradient(to top, #000 0%, rgba(0,0,0,0.85) 55%, rgba(0,0,0,0.35) 78%, transparent 95%);
-  opacity: .9;
+  opacity: .8;
 }
 .hero-bg .glow {
   position: absolute; width: 940px; height: 940px; right: -210px; top: -210px;
