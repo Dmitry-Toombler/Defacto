@@ -303,14 +303,14 @@ header.site {
 .sec-head .link { flex: none; }
 
 /* ---------- маркиза вендоров ---------- */
-.marquee { border-block: 1px solid rgba(255,170,40,0.55); padding-block: 30px; overflow: hidden; box-shadow: inset 0 1px 0 rgba(255,190,60,0.4), inset 0 -1px 0 rgba(255,190,60,0.4), 0 0 28px rgba(255,150,30,0.14); }
+.marquee { border-block: 1px solid rgba(255,197,46,0.45); padding-block: 30px; overflow: hidden; box-shadow: inset 0 1px 0 rgba(255,197,46,0.3), inset 0 -1px 0 rgba(255,197,46,0.3), 0 0 24px rgba(255,197,46,0.12); }
 .marquee-track { display: flex; gap: 56px; width: max-content; animation: scroll 42s linear infinite; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes scroll { to { transform: translateX(-50%); } }
 .marquee-track img {
   height: 40px; width: auto; display: block;
-  filter: brightness(0) invert(1) drop-shadow(0 0 5px rgba(255,170,40,0.9)) drop-shadow(0 0 16px rgba(255,140,20,0.55)) drop-shadow(0 0 32px rgba(255,110,10,0.28));
-  opacity: .78;
+  filter: brightness(0) invert(1) drop-shadow(0 0 4px rgba(255,197,46,0.9)) drop-shadow(0 0 16px rgba(255,197,46,0.45));
+  opacity: .85;
   transition: opacity .25s ease;
 }
 .marquee-track img:hover { opacity: 1; }
