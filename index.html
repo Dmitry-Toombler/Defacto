@@ -451,9 +451,11 @@ footer.site::before {
 }
 .moon-bg { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
 .moon-bg .crater {
-  position: absolute; left: 20px; bottom: 20px; width: min(380px, 30vw); height: auto;
-  filter: grayscale(1) brightness(1.08) contrast(1.1);
-  opacity: .92;
+  position: absolute; right: 7%; top: 24px; width: min(380px, 28vw); height: auto;
+  filter: grayscale(1) brightness(0.6) contrast(1.1);
+  opacity: .68;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 42%, transparent 58%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 42%, transparent 58%);
 }
 .foot-orbit {
   position: absolute; right: 9%; top: 55px; width: 340px; height: 340px; z-index: 0; pointer-events: none; perspective: 600px;
