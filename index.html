@@ -449,6 +449,18 @@ footer.site::before {
   background: radial-gradient(ellipse 50% 48% at 50% 50%, rgba(255,197,46,0.21), transparent 62%);
   filter: blur(42px);
 }
+.craters { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
+.craters .crater {
+  position: absolute; border-radius: 50%;
+  border: 1px solid rgba(255,197,46,0.15);
+  background:
+    radial-gradient(circle at 34% 28%, rgba(255,197,46,0.12), rgba(255,197,46,0) 46%),
+    radial-gradient(circle at 52% 60%, rgba(0,0,0,0.5), rgba(0,0,0,0) 64%);
+  box-shadow:
+    inset 2px 3px 8px rgba(0,0,0,0.55),
+    inset -1px -1px 3px rgba(255,255,255,0.04),
+    0 1px 0 rgba(255,255,255,0.04);
+}
 .foot-orbit {
   position: absolute; right: 9%; top: 55px; width: 340px; height: 340px; z-index: 0; pointer-events: none; perspective: 600px;
 }
@@ -1004,6 +1016,14 @@ footer.site::before {
 </main>
 
 <footer class="site">
+  <div class="craters" aria-hidden="true">
+    <span class="crater" style="width:210px;height:210px;left:4%;bottom:-70px;"></span>
+    <span class="crater" style="width:92px;height:92px;left:19%;bottom:48px;"></span>
+    <span class="crater" style="width:56px;height:56px;left:32%;bottom:156px;"></span>
+    <span class="crater" style="width:140px;height:140px;right:29%;bottom:-24px;"></span>
+    <span class="crater" style="width:66px;height:66px;right:7%;top:14%;"></span>
+    <span class="crater" style="width:42px;height:42px;right:15%;top:6%;"></span>
+  </div>
   <div class="foot-orbit" aria-hidden="true"><span class="fly-dot fd1"></span><span class="fly-dot fd2"></span><span class="ring r1"></span><span class="ring r2"></span><div class="mini-cube"><div class="mc f1"><div class="logo"><svg class="max-w-32 sm:max-w-none" width="186" height="33" viewBox="0 0 186 33" fill="none" xmlns="http://www.w3.org/2000/svg">
     <g id="Logo">
         <g id="log">
