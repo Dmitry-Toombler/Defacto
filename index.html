@@ -225,16 +225,13 @@ header.site {
 }
 @keyframes halo-pulse { 0%, 100% { opacity: .65; } 50% { opacity: 1; } }
 .p-dot {
-  position: absolute; width: 6px; height: 6px; border-radius: 50%;
-  background: #ffc52e;
-  box-shadow: 0 0 8px rgba(255,197,46,0.95), 0 0 18px rgba(255,197,46,0.55), 0 0 32px rgba(255,197,46,0.25);
+  position: absolute; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 8px var(--accent-glow);
   pointer-events: none; z-index: 1;
-  animation: pdot-pulse 3.2s ease-in-out infinite;
+  animation: fly 7s ease-in-out infinite;
 }
-.p-dot.p1 { top: 16%; left: 10%; }
-.p-dot.p2 { top: 26%; right: 12%; animation-delay: .6s; }
-.p-dot.p3 { bottom: 20%; left: 16%; animation-delay: 1.2s; }
-@keyframes pdot-pulse { 0%, 100% { transform: scale(1); opacity: .55; } 50% { transform: scale(1.6); opacity: 1; } }
+.p-dot.p1 { top: 10%; left: 16%; }
+.p-dot.p2 { bottom: 14%; right: 18%; animation-delay: 2.5s; }
 
 /* ---------- секции ---------- */
 .section { padding-block: 96px; }
@@ -747,7 +744,7 @@ footer.site::before {
         <div class="orbit"></div>
         <div class="orbit o2"></div>
         <div class="halo"></div>
-        <span class="p-dot p1"></span><span class="p-dot p2"></span><span class="p-dot p3"></span>
+        <span class="p-dot p1"></span><span class="p-dot p2"></span>
         <div class="cube-scene">
           <div class="cube">
             <div class="face f1"></div>
